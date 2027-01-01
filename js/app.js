@@ -7,6 +7,7 @@
 const VIDEOS = [
   {title:"Reel dinámico para redes", type:"redes", format:"vertical", src:"videos/01.mp4", thumb:"img/01.webp"},
   {title:"Inauguración de Restaurante", type:"eventos", format:"vertical", src:"videos/02.mp4", thumb:"img/02.webp"},
+    {title:"Reel corto", type:"redes", format:"vertical", src:"videos/11.mp4", desc:"Reel corto para redes sociales"},
   {title:"Invitación a Evento", type:"eventos", format:"vertical", src:"videos/03.mp4", thumb:"img/03.jpg"},
   {title:"Reel Inspirador", type:"redes", format:"vertical", src:"videos/04.mp4", thumb:"img/04.webp"},
   {title:"Contenido Divertido", type:"redes", format:"vertical", src:"videos/05.mp4", thumb:"img/05.webp"},
@@ -14,8 +15,8 @@ const VIDEOS = [
   {title:"Reel Entrevista", type:"redes", format:"vertical", src:"videos/07.mp4", thumb:"img/07.webp"},
   {title:"Evento Académico", type:"eventos", format:"vertical", src:"videos/08.mp4", thumb:"img/08.jpg"},
   {title:"Historia Interesante", type:"redes", format:"vertical", src:"videos/09.mp4", thumb:"img/09.webp"},
-  {title:"Marca de pizza", type:"redes", format:"vertical", src:"videos/10.mp4", desc:"Edición fluida y atractiva para una marca de pizza"},
-  {title:"Reel corto", type:"redes", format:"vertical", src:"videos/11.mp4", desc:"Reel corto para redes sociales"}
+  {title:"Marca de pizza", type:"redes", format:"vertical", src:"videos/10.mp4", desc:"Edición fluida y atractiva para una marca de pizza"}
+ 
 ];
 
 const grid = document.getElementById('grid');
